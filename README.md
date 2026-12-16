@@ -16,8 +16,7 @@ The package is compatible with Python 3.6+. The full list of dependencies is rep
 ## Usage
 
 ```python
-from pycre.cre import CRE
-from pycre.dataset import dataset_generator
+from pycre import CRE, dataset_generator
 
 # generate synthetic dataset
 X, y, z, _ = dataset_generator()
@@ -26,8 +25,8 @@ X, y, z, _ = dataset_generator()
 model = CRE()
 model.fit(X, y, z)
 
-# visualize 
-model.plot()
+# visualize
+model.visualize()
 
 # predict
 ite_pred = model.eval(X)
