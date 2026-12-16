@@ -1,4 +1,4 @@
-from decision_rules import get_rules_matrix
+from .decision_rules import get_rules_matrix
 
 def predict(X, model):
     """

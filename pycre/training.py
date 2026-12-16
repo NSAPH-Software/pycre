@@ -1,9 +1,9 @@
-from dataset import honest_splitting
-from arguments import check_data
-from ite import estimate_ite
-from decision_rules import generate_rules, get_rules_matrix
-from decision_rules import rules_filtering, stability_selection
-from aate import estimate_aate
+from .dataset import honest_splitting
+from .arguments import check_data
+from .ite import estimate_ite
+from .decision_rules import generate_rules, get_rules_matrix
+from .decision_rules import rules_filtering, stability_selection
+from .aate import estimate_aate
 
 import pandas as pd
 

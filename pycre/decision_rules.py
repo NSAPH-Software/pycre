@@ -4,7 +4,7 @@ import pandas as pd
 from sklearn.linear_model import LassoCV
 from sklearn.utils import resample
 
-from tree import DecisionTree
+from .tree import DecisionTree
 
 
 def generate_rules(X, ite, 

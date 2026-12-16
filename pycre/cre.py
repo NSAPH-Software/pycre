@@ -1,9 +1,9 @@
-from parsers import get_parser
-from arguments import check_args
-from dataset import dataset_generator
-from plot import plot_aate
-from training import train
-from predict import predict
+from .parsers import get_parser
+from .arguments import check_args
+from .dataset import dataset_generator
+from .plot import plot_aate
+from .training import train
+from .predict import predict
 import traceback
 
 import numpy as np
@@ -102,8 +102,7 @@ class CRE:
 
     Examples
     --------
-    >>> from cre import CRE
-    >>> from dataset import dataset_generator
+    >>> from pycre import CRE, dataset_generator
     >>> X, y, z, _ = dataset_generator()
     >>> model = CRE()
     >>> model.fit(X, y, z)
